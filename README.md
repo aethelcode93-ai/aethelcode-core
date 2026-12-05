@@ -1,9 +1,14 @@
-# aethelcode-core
-Quantitative Finance And Data Science frameworks for high school students.
-Official Platform: carrd.co
-Phython Core Project: We use data to automate finance. Our main algorithm analyzes asset prices to detect market signals. If the stock increases more than four percent, the system automatically approves the trade. This clean code logic removes human mistakes and allows high frequency trading system to scan thousands of market numbers per second without any delay.
-Portfolio Risk Analyzer: Our secondary algorithm evaluates asset stability. The software tracks market volatility. If the index is lower then five parcent, the computer executes the trade. This data system shields capital distribution.
-Capital Allocation Optimizer:
-Our third algorithm calculates tech budget distribution. The software tracks investment funds. If the technology ratio is safe, the computer approves the money allocation. This clean logic helps modern trading groups protect their capital and run international financial systems automatically.
-Sentiment Analysis Engine:
-Our fourth algorithm scans financial news headlines. The software detects market emotions and investor fear. By converting text into numerical scores, the system predicts sudden price drops. This behavioral data model helps quantitative portfolios stay ahead of human panic.
+# AethelCode Core
+
+Quantitative finance and data science frameworks for high school students. We use data logic to automate financial models, reduce human mistakes, and explore market signals.
+
+## Included Python Scripts
+- `risk_model.py` — Portfolio Risk Analyzer: evaluates asset stability and risk-return ratios.
+- `budget_allocator.py` — Capital Allocation Optimizer: automates percentage-based investment distribution.
+- `market_trend.py` — Trend Signal Detector: tracks upward and downward price movements.
+- `motivation_bot.py` — Daily Study Boost: delivers randomized inspiration for student builders.
+- `birthday_vault.py` — Milestone Capsule: tracks the countdown toward the Class of 2034.
+
+## Official Platform & Resources
+- **Website & Study Guides:** [aethelcode.carrd.co](https://aethelcode.carrd.co)
+- **Community:** Join our official Discord server through the hub link above.
