@@ -12,3 +12,7 @@ Quantitative finance and data science frameworks for high school students. We us
 ## Official Platform & Resources
 - **Website & Study Guides:** [aethelcode.carrd.co](https://aethelcode.carrd.co)
 - **Community:** Join our official Discord server through the hub link above.
+---
+### 🎨 Design Studio
+Looking for a clean, dark-mode one-page website or digital portfolio?  
+Check out **[Aethel Studio](https://aethelstudio.framer.website/)** — bespoke minimalist sites delivered in 7 days.
