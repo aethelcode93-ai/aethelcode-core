@@ -16,3 +16,4 @@ Quantitative finance and data science frameworks for high school students. We us
 ### 🎨 Design Studio
 Looking for a clean, dark-mode one-page website or digital portfolio?  
 Check out **[Aethel Studio](https://aethelstudio.framer.website/)** — bespoke minimalist sites delivered in 7 days.
+- **`grade_goal_planner.py`** — Academic GPA & exam goal calculator with automatic `.txt` progress reporting for students.
