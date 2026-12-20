@@ -17,3 +17,4 @@ Quantitative finance and data science frameworks for high school students. We us
 Looking for a clean, dark-mode one-page website or digital portfolio?  
 Check out **[Aethel Studio](https://aethelstudio.framer.website/)** — bespoke minimalist sites delivered in 7 days.
 - **`grade_goal_planner.py`** — Academic GPA & exam goal calculator with automatic `.txt` progress reporting for students.
+- **`focus_pomodoro_cli.py`** — Minimalist terminal Pomodoro focus timer with visual progress bar and motivational quotes for deep study sessions.
